@@ -1,0 +1,17 @@
+{
+  "heartbeatAssetName": "MasterLogin_Heartbeat",
+  "heartbeatFormat": "yyyy-MM-dd HH:mm:ss",
+  "staleMinutes": 30,
+  "startupGraceMinutes": 60,
+  "accountsTable": "[RPA_Statistics].[dbo].[MasterLogin_Accounts]",
+  "lockOwner": "Master Login",
+  "orchestratorUrl": "https://hq-rpaorchest.internal.eg.vodafone.com",
+  "organizationUnitId": "28",
+  "masterLoginReleaseName": "Master Login",
+  "killWaitTimeoutSeconds": 300,
+  "killPollIntervalSeconds": 15,
+  "notifyTo": "mazen.ehababoali@vodafone.com.eg",
+  "smtpServer": "10.230.30.32",
+  "smtpPort": 25,
+  "mailFrom": "RPA.Robot@vodafone.com"
+}
